@@ -1,0 +1,27 @@
+[project]
+name = "jpegmediaexp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=4.8.5",
+    "httpx[socks]>=0.28.1",
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "pillow>=12.2.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.16.0",
+]
+
+[project.scripts]
+jpegmediaexp = "jpegmediaexp.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
